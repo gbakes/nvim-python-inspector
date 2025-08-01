@@ -1,0 +1,39 @@
+{
+  "variables": {
+    "x": {
+      "type": "int",
+      "value": 42,
+      "repr": "42"
+    },
+    "y": {
+      "type": "str",
+      "length": 11,
+      "repr": "'hello world'"
+    },
+    "z": {
+      "type": "list",
+      "length": 5,
+      "element_types": ["int"],
+      "elements": [1, 2, 3, 4, 5]
+    },
+    "data_dict": {
+      "type": "dict",
+      "key_count": 3,
+      "keys": ["a", "b", "c"],
+      "value_types": ["int"]
+    },
+    "arr": {
+      "type": "ndarray",
+      "shape": [5],
+      "dtype": "float64",
+      "size": 5,
+      "ndim": 1
+    },
+    "df": {
+      "type": "DataFrame",
+      "shape": [3, 3],
+      "columns": ["Name", "Age", "Score"],
+      "has_nulls": false
+    }
+  }
+}
